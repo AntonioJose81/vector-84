@@ -1,52 +1,162 @@
 {
-  "updated_at": "2026-12-17T00:58:17.412252+00:00",
+  "updated_at": "2026-12-17T11:41:30.695877+00:00",
   "edition": "2026.12.17",
   "ai_curated": true,
   "briefing": {
     "date": "2026-12-17",
-    "headline": "IA generativa para FDM y macroinversiones en agentes autónomos",
-    "intro": "Hoy la IA acelera el diseño directo para impresión 3D FDM en segundos, mientras el ecosistema emprendedor y los polímeros de alto rendimiento marcan el ritmo industrial.",
+    "headline": "IA descentralizada, hardware híbrido y el auge de los servicios digitales",
+    "intro": "VECTOR 84, hoy la frontera tecnológica une la generación de modelos locales con la evolución de la impresión 3D hacia circuitos y negocio digital.",
     "bullets": [
       {
         "category": "ia",
-        "label": "IA GENERATIVA 3D",
-        "text": "Hi3D lanza AI V3.0 Flash, capaz de generar modelos 3D con mallas limpias listas para laminar y fabricar en 18 segundos.",
-        "ref_id": "news-af495f8ba2"
+        "label": "AGENTES IA",
+        "text": "Los bots ya representan el 60% del tráfico web global impulsados por scrapers de entrenamiento.",
+        "ref_id": "news-c2431685fe"
       },
       {
         "category": "fdm",
         "label": "EXTRUSIÓN FDM",
-        "text": "Repentium completa su sistema FFF multirresolución RX150 para la producción industrial en serie con polímeros de alto rendimiento como PEEK.",
-        "ref_id": "news-e081f8d906"
+        "text": "Faradaic combina impresión Voron y galvanoplastia para integrar circuitos conductores de cobre en piezas.",
+        "ref_id": "news-d554682ad8"
       },
       {
         "category": "emprendimiento",
-        "label": "INVERSIÓN TECH",
-        "text": "La plataforma de ciberseguridad Cyera levanta mil millones, alcanzando una valoración de 20.000 millones enfocada en proteger agentes autónomos.",
-        "ref_id": "news-c819d0ec67"
+        "label": "MODELOS DE NEGOCIO",
+        "text": "Creality diversifica ingresos logrando que su ecosistema digital y Creality Cloud superen los márgenes del hardware.",
+        "ref_id": "news-14d0ad50c6"
       },
       {
         "category": "cruce",
-        "label": "CRUCE IA×FDM",
-        "text": "Investigadores combinan experimentos de laboratorio y aprendizaje automático para optimizar la extrusión radial de disipadores LED impresos en 3D.",
-        "ref_id": "news-5aa150b54b"
-      },
-      {
-        "category": "fdm",
         "label": "PAPER DESTACADO",
-        "text": "Un estudio analiza el tratamiento con plasma de argón para mejorar significativamente la imprimibilidad y resistencia interlaminar del filamento PLA.",
-        "ref_id": "paper-d5170cfccb"
+        "text": "Un nuevo estudio demuestra cómo optimizar la reología del PLA con estearato de calcio para lograr impresiones 3D más estables.",
+        "ref_id": "paper-3694b255e4"
       }
     ]
   },
   "news": [
     {
+      "id": "news-ae85e8ca46",
+      "type": "news",
+      "title_es": "El estado de la IA en 2026: 10 gráficos que definen el cambio de paradigma",
+      "original_title": "These 10 charts show what changed in AI in 2026",
+      "summary_es": "Un análisis exhaustivo muestra que el escalado de modelos está llegando a sus límites físicos y de datos, mientras China reduce la brecha con EE.UU. a solo meses de diferencia. La inversión se está desplazando masivamente hacia la robótica y la infraestructura de centros de datos.",
+      "deep_summary_es": "La escasez de datos de entrenamiento de calidad está forzando a la industria a buscar eficiencia en lugar de tamaño bruto. Para los emprendedores, esto significa que la ventaja competitiva se traslada a la implementación vertical y al hardware especializado.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review AI",
+      "published_at": "2026-12-17T09:40:09+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+      "categories": [
+        "ia",
+        "emprendimiento"
+      ],
+      "primary_category": "ia",
+      "is_crossover": true,
+      "importance": 10,
+      "tags": [
+        "LLM",
+        "Inversión",
+        "Robótica"
+      ]
+    },
+    {
+      "id": "news-c2431685fe",
+      "type": "news",
+      "title_es": "Los bots ya superan a los humanos en el tráfico global de internet",
+      "original_title": "Bots have taken over the internet. The data confirms it",
+      "summary_es": "Por primera vez, el 60% de las solicitudes web provienen de agentes automatizados, según Cloudflare. El aumento se debe principalmente a los scrapers de entrenamiento de IA que rastrean la red de forma intensiva.",
+      "deep_summary_es": "Este cambio tiene implicaciones profundas en la ciberseguridad y en la economía del contenido. Las empresas deben adaptar su infraestructura para distinguir entre tráfico humano legítimo y bots de IA que consumen recursos masivos.",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review AI",
+      "published_at": "2026-12-16T14:00:00+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
+      "categories": [
+        "ia"
+      ],
+      "primary_category": "ia",
+      "is_crossover": false,
+      "importance": 9,
+      "tags": [
+        "Web Scraping",
+        "Cloudflare",
+        "Seguridad"
+      ]
+    },
+    {
+      "id": "news-4be2f6ec42",
+      "type": "news",
+      "title_es": "Por qué la IA necesita aprender a moverse: El reto de la ejecución robótica",
+      "original_title": "AI taught robots to think. Now they need to learn to move.",
+      "summary_es": "A pesar de los avances en razonamiento, los robots aún fallan en la ejecución física rápida y fiable. El artículo explora por qué ver vídeos no es suficiente y por qué cada robot debe practicar en su propio cuerpo.",
+      "deep_summary_es": "Se analiza la distinción entre el Sistema 1 (intuitivo/rápido) y el Sistema 2 (lógico/lento) de Kahneman aplicada a la robótica. La clave del futuro está en el aprendizaje por refuerzo físico.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Technology Review AI",
+      "published_at": "2026-12-15T08:24:23+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+      "categories": [
+        "ia"
+      ],
+      "primary_category": "ia",
+      "is_crossover": false,
+      "importance": 9,
+      "tags": [
+        "Robótica",
+        "Aprendizaje por Refuerzo",
+        "Hardware"
+      ]
+    },
+    {
+      "id": "news-1c1029e3ac",
+      "type": "news",
+      "title_es": "Diffusers.js: Generación local de imagen y vídeo directamente en el navegador",
+      "original_title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary_es": "Hugging Face ha lanzado Diffusers.js, permitiendo ejecutar modelos de difusión de forma local utilizando WebGPU. Esto elimina la necesidad de servidores costosos y mejora la privacidad del usuario.",
+      "deep_summary_es": "La capacidad de realizar inferencia pesada en el cliente es un cambio radical para las aplicaciones web de IA. Reduce la latencia y los costes operativos para los desarrolladores indie.",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+      "categories": [
+        "ia"
+      ],
+      "primary_category": "ia",
+      "is_crossover": false,
+      "importance": 9,
+      "tags": [
+        "Hugging Face",
+        "WebGPU",
+        "Open Source"
+      ]
+    },
+    {
+      "id": "news-d554682ad8",
+      "type": "news",
+      "title_es": "Faradaic: La impresora que combina extrusión de plástico y galvanoplastia",
+      "original_title": "Faradaic Printer Extrudes, Electroplates",
+      "summary_es": "Un proyecto experimental basado en una Voron con cambio de herramientas permite depositar pintura de grafito y posteriormente aplicar cobre mediante electrolitos. El sistema busca integrar circuitos conductores directamente en piezas impresas en 3D.",
+      "deep_summary_es": "Aunque los resultados actuales son preliminares, la integración de procesos químicos de galvanoplastia en una plataforma FDM abre puertas a la electrónica integrada. Es un ejemplo avanzado de modificación de hardware open-source para aplicaciones industriales.",
+      "url": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
+      "source": "Hackaday 3D Printing",
+      "published_at": "2026-12-10T11:19:41+00:00",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/single-layer.jpg?w=800",
+      "categories": [
+        "fdm"
+      ],
+      "primary_category": "fdm",
+      "is_crossover": false,
+      "importance": 9,
+      "tags": [
+        "Voron",
+        "Electroplating",
+        "Hardware"
+      ]
+    },
+    {
       "id": "news-af495f8ba2",
       "type": "news",
-      "title_es": "Hi3D lanza AI V3.0 Flash, un modelo capaz de generar modelos 3D listos para imprimir en 18 segundos",
+      "title_es": "Hi3D lanza AI V3.0 Flash: Modelos 3D imprimibles generados en 18 segundos",
       "original_title": "Hi3D Launches AI V3.0 Flash, An AI Model that Generates Printable 3D Models in 18 Seconds",
-      "summary_es": "Hi3D ha presentado un nuevo modelo de inteligencia artificial enfocado en resolver el principal problema de la generación 3D: obtener mallas limpias y libres de errores geométricos que se puedan laminar y fabricar directamente.",
-      "deep_summary_es": "La generación de IA a partir de imágenes suele arrojar geometrías no manifold y grosores imposibles para extrusión. Soluciones orientadas a validación estructural y G-code directo reducen drásticamente la fricción en la impresión 3D FDM.",
+      "summary_es": "Hi3D ha presentado una nueva versión de su modelo de IA capaz de transformar imágenes en archivos 3D listos para imprimir en tiempo récord. A diferencia de otros generadores, este se enfoca en la viabilidad geométrica para la fabricación aditiva.",
+      "deep_summary_es": "El avance es crítico para el flujo de trabajo FDM, ya que elimina la necesidad de limpieza manual de mallas. La capacidad de generar geometría 'manifold' directamente desde una imagen simplifica drásticamente la creación de contenido para usuarios finales.",
       "url": "https://www.3dnatives.com/en/hi3d-ai-v3-flash-printable-3d-models-09122026/",
       "source": "3DNatives",
       "published_at": "2026-12-09T14:00:35+00:00",
@@ -59,44 +169,113 @@
       "is_crossover": true,
       "importance": 9,
       "tags": [
-        "IA",
-        "Modelado 3D",
-        "FDM",
-        "Generativo"
+        "IA Generativa",
+        "STL",
+        "Prototipado"
       ]
     },
     {
-      "id": "news-c819d0ec67",
+      "id": "news-ac06f18b25",
       "type": "news",
-      "title_es": "Cyera, startup de ciberseguridad centrada en la protección de agentes de IA, levanta 1.000 millones",
-      "original_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "summary_es": "La plataforma de ciberseguridad Cyera ha alcanzado una valoración de 20.000 millones de dólares tras una macrofinanciación destinada a monitorizar y auditar el comportamiento de agentes autónomos corporativos.",
-      "deep_summary_es": "A medida que las empresas despliegan flotas de agentes de IA con permisos de escritura y ejecución, la seguridad perimetral de los datos y el control de acciones autónomas se convierten en el segmento inversor más lucrativo.",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "title_es": "Neumáticos sin aire impresos en 3D ganan el premio Popular Science 2026",
+      "original_title": "3D printed airless tires win Popular Science award",
+      "summary_es": "Desarrollados por Print&Live UA e iSCALE3D, estos neumáticos para vehículos terrestres no tripulados (UGV) han sido reconocidos por su innovación en servicios de emergencia. Utilizan fabricación aditiva de gran formato para crear estructuras resilientes.",
+      "deep_summary_es": "El diseño paramétrico permite ajustar la rigidez del neumático según el terreno, algo imposible con métodos tradicionales. Este avance valida la impresión FDM de gran formato para componentes críticos en defensa y rescate.",
+      "url": "https://3dprintingindustry.com/news/3d-printed-airless-tires-win-popular-science-award-290458/",
+      "source": "3D Printing Industry",
+      "published_at": "2026-12-17T10:56:26+00:00",
+      "image": "https://3dprintingindustry.com/app/uploads/2026/12/airless-reifen-studio-iscale3d.jpg",
+      "categories": [
+        "fdm"
+      ],
+      "primary_category": "fdm",
+      "is_crossover": false,
+      "importance": 8,
+      "tags": [
+        "Gran Formato",
+        "UGV",
+        "Diseño Paramétrico"
+      ]
+    },
+    {
+      "id": "news-1602d01abd",
+      "type": "news",
+      "title_es": "Higgsfield: El rápido ascenso de la startup de generación de vídeo con IA",
+      "original_title": "How Higgsfield built a fast-growing business around AI video",
+      "summary_es": "El cofundador de Higgsfield detalla cómo su enfoque en la velocidad y la eficiencia les ha permitido ganar terreno frente a gigantes del sector. La empresa se centra en herramientas de creación de contenido dinámico para redes sociales y marketing.",
+      "deep_summary_es": "Su modelo de negocio demuestra que hay espacio para startups ágiles en el saturado mercado de la IA si se enfocan en nichos específicos de usuario. La optimización de la inferencia es su principal ventaja tecnológica.",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
       "source": "TechCrunch AI",
-      "published_at": "2026-12-16T19:13:34+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800",
+      "published_at": "2026-12-17T04:53:24+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/GettyImages-2259021916.jpg?w=1024",
       "categories": [
         "ia",
+        "emprendimiento"
+      ],
+      "primary_category": "ia",
+      "is_crossover": true,
+      "importance": 8,
+      "tags": [
+        "Video AI",
+        "Startup",
+        "SaaS"
+      ]
+    },
+    {
+      "id": "news-e5d3209b73",
+      "type": "news",
+      "title_es": "Modernización de infraestructura empresarial para la era de la IA",
+      "original_title": "Modernizing enterprise infrastructure for AI",
+      "summary_es": "Gartner identifica la computación híbrida como la tendencia principal para 2026. Las empresas están moviendo cargas de trabajo de IA de la nube pública a infraestructuras locales para mejorar la seguridad y reducir costes.",
+      "deep_summary_es": "El 'Cloud-first' ya no es la norma absoluta. La necesidad de procesar datos sensibles cerca de la fuente está impulsando la demanda de hardware de inferencia local y centros de datos privados.",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review AI",
+      "published_at": "2026-12-16T13:30:00+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840",
+      "categories": [
+        "ia",
+        "emprendimiento"
+      ],
+      "primary_category": "ia",
+      "is_crossover": true,
+      "importance": 8,
+      "tags": [
+        "Infraestructura",
+        "Gartner",
+        "Cloud Híbrido"
+      ]
+    },
+    {
+      "id": "news-14d0ad50c6",
+      "type": "news",
+      "title_es": "Análisis financiero de Creality: El auge de los servicios digitales y la nube",
+      "original_title": "3D Printing Industry review of the year: Where the money went in the first half of 2026",
+      "summary_es": "Creality está transformando su modelo de negocio, pasando de vender solo hardware a monetizar su ecosistema digital. Creality Cloud ya genera márgenes significativamente superiores a la venta de impresoras físicas.",
+      "deep_summary_es": "Con su salida a bolsa en Hong Kong, la empresa demuestra que el futuro de la impresión 3D de consumo está en los servicios de suscripción y el marketplace de modelos. Es un cambio estratégico que otros fabricantes podrían imitar.",
+      "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-where-the-money-went-in-the-first-half-of-2026-290426/",
+      "source": "3D Printing Industry",
+      "published_at": "2026-12-16T11:52:11+00:00",
+      "image": "https://3dprintingindustry.com/app/uploads/2026/09/PXL_20260824_023348409-scaled-1.jpg",
+      "categories": [
+        "fdm",
         "emprendimiento"
       ],
       "primary_category": "emprendimiento",
       "is_crossover": true,
       "importance": 8,
       "tags": [
-        "Ciberseguridad",
-        "Agentes IA",
-        "Startup",
-        "Financiación"
+        "Creality",
+        "Estrategia",
+        "Cloud"
       ]
     },
     {
       "id": "news-e081f8d906",
       "type": "news",
-      "title_es": "Repentium completa su sistema FFF multirresolución RX150 para producción en serie",
+      "title_es": "Repentium finaliza la RX150: Impresión FFF multirresolución para producción en serie",
       "original_title": "Repentium completes RX150 multi-resolution FFF system for series production",
-      "summary_es": "La startup de tecnología profunda Repentium ha finalizado el desarrollo de la RX150, una impresora 3D industrial FFF diseñada para fabricar piezas complejas en polímeros de alto rendimiento como PEEK, PEKK y PEI.",
-      "deep_summary_es": "Tras siete años de desarrollo, este sistema apunta directamente al nicho industrial exigente donde la repetibilidad y el control térmico en extrusión de filamento técnico son críticos para sustituir mecanizados metálicos.",
+      "summary_es": "La startup austriaca Repentium ha completado el desarrollo de su impresora industrial RX150 tras siete años de investigación. El sistema destaca por su capacidad de procesar polímeros de alto rendimiento como PEEK y PEI con una precisión dimensional superior.",
+      "deep_summary_es": "Su proceso de multirresolución permite optimizar los tiempos de fabricación en piezas de gran formato sin sacrificar el acabado superficial. Es un hito para el ecosistema de startups de hardware que buscan competir en el sector de la fabricación final.",
       "url": "https://www.voxelmatters.com/repentium-completes-rx150-multi-resolution-fff-system-for-series-production/",
       "source": "VoxelMatters",
       "published_at": "2026-12-16T11:38:44+00:00",
@@ -109,72 +288,45 @@
       "is_crossover": true,
       "importance": 8,
       "tags": [
-        "FFF",
         "PEEK",
-        "Startup",
-        "Industrial"
+        "FFF Industrial",
+        "Startup"
       ]
     },
     {
-      "id": "news-a7c16d9345",
+      "id": "news-0eed3d618a",
       "type": "news",
-      "title_es": "Snapmaker supera las 200.000 unidades enviadas de su impresora 3D U1 con sistema de cambio de herramientas",
-      "original_title": "Snapmaker U1 Passes 200,000 Units Shipped, a First for a Toolchanger 3D Printer",
-      "summary_es": "La compañía de Shenzhen ha alcanzado un hito comercial histórico con su modelo U1, convirtiéndose en el primer sistema de cabezales intercambiables en superar ese volumen de distribución mundial.",
-      "deep_summary_es": "El éxito de la U1 refleja la demanda masiva de impresoras multimaterial y multicolor basadas en tecnología de toolchanger frente a los sistemas tradicionales de múltiples filamentos por un único hotend.",
-      "url": "https://3dprintingindustry.com/news/snapmaker-u1-passes-200000-units-shipped-a-first-for-a-toolchanger-3d-printer-290274/",
-      "source": "3D Printing Industry",
-      "published_at": "2026-12-16T11:22:35+00:00",
-      "image": "https://3dprintingindustry.com/app/uploads/2026/12/2C401C5898CFAC68.D943196B00000000-1.jpg",
+      "title_es": "NVIDIA Kumo-Labs: Predicción de datos tabulares mediante LLMs",
+      "original_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary_es": "NVIDIA ha presentado un modelo que aplica el aprendizaje en contexto de los LLMs a datos tabulares tradicionales. Esto permite realizar predicciones complejas sin necesidad de reentrenar modelos específicos para cada tabla.",
+      "deep_summary_es": "Históricamente, los LLMs han fallado en datos estructurados. Este avance permite integrar inteligencia de negocio directamente en flujos de trabajo de IA generativa, facilitando la toma de decisiones basada en datos.",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-15T18:00:53+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
       "categories": [
-        "fdm"
+        "ia"
       ],
-      "primary_category": "fdm",
+      "primary_category": "ia",
       "is_crossover": false,
       "importance": 8,
       "tags": [
-        "Snapmaker",
-        "Toolchanger",
-        "Multimaterial",
-        "FDM"
+        "NVIDIA",
+        "Data Science",
+        "LLM"
       ]
     },
     {
-      "id": "news-5aa150b54b",
+      "id": "news-ba2aeecae3",
       "type": "news",
-      "title_es": "Una chimenea impresa en 3D mejora la refrigeración pasiva en disipadores de LED",
-      "original_title": "3D Printed Chimney Could Improve Passive Cooling for LED Heat Sinks",
-      "summary_es": "Investigadores de la SEOULTECH han probado que un diseño complementario impreso en 3D mejora la disipación térmica pasiva en LED de alta potencia. El equipo combinó experimentos de laboratorio con simulaciones por ordenador y aprendizaje automático para optimizar las geometrías de extrusión radial.",
-      "deep_summary_es": "Este estudio demuestra el valor del diseño paramétrico y la fabricación aditiva en la optimización térmica industrial. El uso de machine learning permite acelerar el ciclo de prueba y error en geometrías complejas para hardware electrónico.",
-      "url": "https://3dprintingindustry.com/news/3d-printed-chimney-could-improve-passive-cooling-for-led-heat-sinks-290310/",
-      "source": "3D Printing Industry",
-      "published_at": "2026-12-15T13:45:00+00:00",
-      "image": "https://3dprintingindustry.com/app/uploads/2026/12/assets_MS2047945_000001_STSNU_115_6_Infographic.jpg",
-      "categories": [
-        "fdm",
-        "ia"
-      ],
-      "primary_category": "fdm",
-      "is_crossover": true,
-      "importance": 8,
-      "tags": [
-        "FDM",
-        "Simulación",
-        "Refrigeración",
-        "Machine Learning"
-      ]
-    },
-    {
-      "id": "news-4be2f6ec42",
-      "type": "news",
-      "title_es": "La robótica autónoma se enfrenta a su mayor cuello de botella: pasar de planificar a mover el cuerpo con precisión",
-      "original_title": "AI taught robots to think. Now they need to learn to move.",
-      "summary_es": "Expertos en IA aplicada señalan que los modelos actuales entienden la semántica del entorno, pero fallan en la ejecución motora rápida debido a la falta de entrenamiento físico en el mundo real.",
-      "deep_summary_es": "Al igual que el sistema de pensamiento humano dual, los robots necesitan dominar la destreza física mediante prueba y error en su propio hardware, más allá de consumir vídeos o datos de internet.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source": "MIT Technology Review AI",
-      "published_at": "2026-12-15T08:24:23+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+      "title_es": "Control de brazos robóticos con Jetson de 8 GB mediante aprendizaje por simulación",
+      "original_title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary_es": "Un nuevo proyecto demuestra cómo entrenar habilidades robóticas en entornos simulados para luego ejecutarlas en hardware real de bajo coste. El sistema utiliza una NVIDIA Jetson para procesar la lógica en tiempo real.",
+      "deep_summary_es": "El 'Sim-to-Real' es fundamental para reducir los riesgos de rotura de hardware durante el entrenamiento. Que funcione en una Jetson de 8 GB abre la puerta a robótica avanzada para makers y pequeñas startups.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
       "categories": [
         "ia"
       ],
@@ -183,42 +335,17 @@
       "importance": 8,
       "tags": [
         "Robótica",
-        "IA",
-        "Simulación",
-        "Control Motor"
-      ]
-    },
-    {
-      "id": "news-1c1029e3ac",
-      "type": "news",
-      "title_es": "Hugging Face presenta Diffusers.js para generar imágenes, vídeo y audio localmente en el navegador",
-      "original_title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "summary_es": "La librería permite ejecutar modelos de difusión multimedia directamente en el cliente web mediante WebAssembly y aceleración por hardware local sin depender de servidores externos.",
-      "deep_summary_es": "Acercar la inferencia generativa multimedia al navegador reduce costes de infraestructura y mejora drásticamente la privacidad del usuario al procesar todo en local.",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
-      "categories": [
-        "ia"
-      ],
-      "primary_category": "ia",
-      "is_crossover": false,
-      "importance": 8,
-      "tags": [
-        "Hugging Face",
-        "WebAssembly",
-        "Generación Local",
-        "JavaScript"
+        "NVIDIA Jetson",
+        "Sim-to-Real"
       ]
     },
     {
       "id": "news-df806450b2",
       "type": "news",
-      "title_es": "Lanzan una plataforma académica para proteger y publicar investigaciones frente al rastreo masivo de las IA",
+      "title_es": "Nueva plataforma para proteger publicaciones académicas frente al entrenamiento de IA",
       "original_title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "summary_es": "Un profesor de UC Berkeley ha desarrollado una infraestructura pensada para que los investigadores compartan sus artículos con seguridad, evitando que los laboratorios de IA rastreen y exploten su propiedad intelectual sin permiso.",
-      "deep_summary_es": "Ante la proliferación de scrapers corporativos para entrenar modelos privativos, surgen iniciativas tecnológicas orientadas a salvaguardar los derechos de los autores académicos y creadores independientes.",
+      "summary_es": "Un profesor de UC Berkeley ha creado una herramienta que permite a los académicos publicar sus trabajos asegurando que no sean utilizados sin permiso por laboratorios de IA. El sistema busca equilibrar la difusión científica con la propiedad intelectual.",
+      "deep_summary_es": "Es una respuesta directa a la captura masiva de datos por parte de grandes modelos de lenguaje. Representa una nueva categoría de startups enfocadas en la soberanía de los datos.",
       "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
       "source": "TechCrunch Startups",
       "published_at": "2026-12-16T20:40:08+00:00",
@@ -231,23 +358,22 @@
       "is_crossover": true,
       "importance": 7,
       "tags": [
-        "Startups",
+        "Propiedad Intelectual",
         "Academia",
-        "Scraping",
-        "Derechos de Autor"
+        "Privacidad"
       ]
     },
     {
-      "id": "news-14d0ad50c6",
+      "id": "news-d7e003d628",
       "type": "news",
-      "title_es": "Creality diversifica ingresos: los servicios en la nube y modelos 3D ya superan el margen del hardware",
-      "original_title": "3D Printing Industry review of the year: Where the money went in the first half of 2026",
-      "summary_es": "Documentos financieros publicados por Creality revelan que su plataforma de pago y comisiones en Creality Cloud arroja márgenes de beneficio muy superiores a la venta directa de impresoras 3D físicas.",
-      "deep_summary_es": "Este movimiento confirma la tendencia de los gigantes de la impresión 3D hacia la creación de ecosistemas de software cerrados y servicios de suscripción para monetizar a su base instalada.",
-      "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-where-the-money-went-in-the-first-half-of-2026-290426/",
-      "source": "3D Printing Industry",
-      "published_at": "2026-12-16T11:52:11+00:00",
-      "image": "https://3dprintingindustry.com/app/uploads/2026/09/PXL_20260824_023348409-scaled-1.jpg",
+      "title_es": "La Universidad de Mainz optimiza su laboratorio con impresión de PEEK en Prusa HT90",
+      "original_title": "Johannes Gutenberg University Mainz cuts lab costs and lead times with the HT90",
+      "summary_es": "Investigadores han logrado reducir costes y tiempos de espera fabricando su propio material de laboratorio en PEEK utilizando la nueva Prusa Pro HT90. Esto sustituye el mecanizado tradicional por una producción interna mucho más ágil.",
+      "deep_summary_es": "El uso de polímeros de ultra-alto rendimiento en impresoras FDM de formato accesible está democratizando la ingeniería química y biomédica. La HT90 demuestra ser capaz de mantener las temperaturas de cámara necesarias para evitar el warping en materiales técnicos.",
+      "url": "https://blog.prusa3d.com/jgu-mainz-cuts-lab-costs-with-the-ht90/",
+      "source": "Prusa Research Blog",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "image": "https://assets.prusa3d.com/cdn-cgi/image/trim.left=3,trim.top=0,trim.width=1920,trim.height=894,width=698,height=325,fit=cover,quality=85,format=auto/https://storage.googleapis.com/prusa3d-content-prod-14e8-asset-manager-prod/e5e5ccd1-a73a-4e4e-98cf-49bab65c05b8.jpg",
       "categories": [
         "fdm"
       ],
@@ -255,23 +381,22 @@
       "is_crossover": false,
       "importance": 7,
       "tags": [
-        "Creality",
-        "Cloud",
-        "Negocio",
-        "SaaS"
+        "PEEK",
+        "Prusa HT90",
+        "Ingeniería"
       ]
     },
     {
-      "id": "news-0eed3d618a",
+      "id": "news-f258e33b5e",
       "type": "news",
-      "title_es": "NVIDIA presenta Kumo-Labs, un modelo de lenguaje tabular para aprendizaje en contexto en LLMs",
-      "original_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary_es": "Hugging Face ha integrado las nuevas propuestas de NVIDIA orientadas a mejorar la predicción de datos tabulares y potenciar las capacidades de razonamiento analítico dentro de los grandes modelos de lenguaje.",
-      "deep_summary_es": "Mejorar el procesamiento de bases de datos estructuradas y tablas complejas amplía notablemente el espectro de aplicación empresarial de los LLM en finanzas y operaciones logísticas.",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title_es": "Tokenizers v1.0.0: Más rápido y robusto para el ecosistema de IA",
+      "original_title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary_es": "Hugging Face ha lanzado la versión 1.0 de su librería de tokenización, fundamental para el procesamiento de lenguaje natural. La actualización mejora la velocidad y la compatibilidad en múltiples plataformas.",
+      "deep_summary_es": "La tokenización es el primer paso crítico en cualquier pipeline de LLM. Una mejora en esta capa base acelera tanto el entrenamiento como la inferencia de modelos en producción.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "source": "Hugging Face Blog",
-      "published_at": "2026-12-15T18:00:53+00:00",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
       "categories": [
         "ia"
       ],
@@ -279,43 +404,18 @@
       "is_crossover": false,
       "importance": 7,
       "tags": [
-        "NVIDIA",
-        "LLM",
-        "Tabulares",
-        "Machine Learning"
-      ]
-    },
-    {
-      "id": "news-ba2aeecae3",
-      "type": "news",
-      "title_es": "Logran controlar un brazo robótico real desde una placa Jetson de 8 GB usando habilidades aprendidas en simulación",
-      "original_title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "summary_es": "Una nueva demostración técnica muestra cómo entrenar políticas de control complejas en entornos virtuales para transferirlas con éxito a hardware de bajo coste y potencia limitada.",
-      "deep_summary_es": "La transferencia sim-to-real en dispositivos edge asequibles democratiza la investigación en robótica inteligente sin necesidad de costosas estaciones de trabajo en la nube.",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face Blog",
-      "published_at": "2026-12-15T15:47:52+00:00",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
-      "categories": [
-        "ia"
-      ],
-      "primary_category": "ia",
-      "is_crossover": false,
-      "importance": 7,
-      "tags": [
-        "Jetson",
-        "Robótica",
-        "Sim-to-Real",
-        "Edge AI"
+        "NLP",
+        "Hugging Face",
+        "Open Source"
       ]
     },
     {
       "id": "news-f95f531be0",
       "type": "news",
-      "title_es": "Freebuff recauda 15 millones de dólares apostando por la financiación publicitaria en herramientas de IA",
+      "title_es": "Freebuff recauda 15 millones de dólares para financiar IA gratuita mediante publicidad",
       "original_title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summary_es": "La startup respaldada por Y Combinator asegura haber alcanzado 1 millón de usuarios con un modelo de negocio basado en ofrecer software de IA gratuito sostenido mediante anuncios segmentados.",
-      "deep_summary_es": "Frente al modelo de suscripción mensual estricta (SaaS), la publicidad contextual emerge como alternativa viable para captar usuarios masivos en herramientas de inteligencia artificial de consumo.",
+      "summary_es": "La startup respaldada por Y Combinator apuesta por un modelo donde los anuncios pagan el coste de computación de las herramientas de IA. Ya cuentan con un millón de usuarios y una facturación anual proyectada de 7.5 millones.",
+      "deep_summary_es": "Este modelo desafía la tendencia de las suscripciones premium en IA. Si logran equilibrar la experiencia de usuario con la carga publicitaria, podrían democratizar el acceso a modelos de lenguaje avanzados.",
       "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
       "source": "TechCrunch Startups",
       "published_at": "2026-12-15T14:00:00+00:00",
@@ -330,66 +430,40 @@
       "tags": [
         "Y Combinator",
         "Monetización",
-        "IA",
-        "Startups"
+        "SaaS"
       ]
     },
     {
-      "id": "news-f87c9385f8",
+      "id": "news-fa9e11bfb0",
       "type": "news",
-      "title_es": "Crean un mercado donde médicos cobran por entrenar clones de IA basados en su experiencia",
-      "original_title": "We might be easier to clone than we think",
-      "summary_es": "Empresas farmacéuticas y tecnológicas están pagando a profesionales sanitarios para clonar mediante IA sus patrones de prescripción y preferencias de tratamiento. El objetivo es simular respuestas humanas con fines de estudio a bajo coste.",
-      "deep_summary_es": "Este fenómeno abre debates éticos profundos sobre la propiedad de la identidad digital y la soberanía de los datos personales frente al apetito insaciable de los modelos de lenguaje por datos especializados.",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "source": "MIT Technology Review AI",
-      "published_at": "2026-12-14T18:07:49+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600",
+      "title_es": "Startup del año 2026 en fabricación aditiva: Vota por la innovación",
+      "original_title": "3Dnatives’ 2026 Startup of the Year: Vote for Your Favorite!",
+      "summary_es": "3Dnatives abre la votación para la startup más disruptiva del año, destacando empresas que trabajan en baterías impresas y nuevos materiales. El concurso refleja el dinamismo del sector emprendedor en 3D.",
+      "deep_summary_es": "Este tipo de eventos son termómetros de hacia dónde va la inversión. Las startups finalistas suelen marcar las tendencias tecnológicas que veremos en el mercado de consumo en los próximos 24 meses.",
+      "url": "https://www.3dnatives.com/en/3dnatives-startup-2026-10122026/",
+      "source": "3DNatives",
+      "published_at": "2026-12-09T23:01:34+00:00",
+      "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/startup-of-the-year.jpg",
       "categories": [
-        "ia",
+        "fdm",
         "emprendimiento"
       ],
-      "primary_category": "ia",
+      "primary_category": "emprendimiento",
       "is_crossover": true,
       "importance": 7,
       "tags": [
-        "LLM",
-        "Ética IA",
-        "Startups",
-        "Gemelos Digitales"
-      ]
-    },
-    {
-      "id": "news-d554682ad8",
-      "type": "news",
-      "title_es": "Faradaic: una impresora 3D Voron modificada que combina extrusión plástica y galvanoplastia en vivo",
-      "original_title": "Faradaic Printer Extrudes, Electroplates",
-      "summary_es": "Un proyecto maker ha transformado una impresora Voron con un sistema de cambio de herramientas capaz de aplicar pintura de grafito, dosificar electrolito y electrodepositar cobre sobre la marcha.",
-      "deep_summary_es": "",
-      "url": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
-      "source": "Hackaday 3D Printing",
-      "published_at": "2026-12-10T11:19:41+00:00",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/single-layer.jpg?w=800",
-      "categories": [
-        "fdm"
-      ],
-      "primary_category": "fdm",
-      "is_crossover": false,
-      "importance": 7,
-      "tags": [
-        "Voron",
-        "Toolchanger",
-        "Galvanoplastia",
-        "Maker"
+        "Startup",
+        "Comunidad",
+        "Innovación"
       ]
     },
     {
       "id": "news-8a40d282df",
       "type": "news",
-      "title_es": "Polymaker introduce un filamento PETG flexible comercializado como G-Flex",
+      "title_es": "Polymaker presenta G-Flex: El PETG diseñado para ser irrompible",
       "original_title": "How Would You Break This Flexible PETG?",
-      "summary_es": "Polymaker ha desarrollado una nueva formulación de PETG con alta flexibilidad y resistencia bautizada como G-Flex, diseñada para mitigar los problemas habituales de atascos y pandeos en extrusoras estándar.",
-      "deep_summary_es": "Conseguir filamentos flexibles que no flaqueen en sistemas de extrusión Bowden o de tracción directa es un avance clave para piezas mecánicas expuestas a impactos y fatiga.",
+      "summary_es": "Polymaker ha lanzado una nueva formulación de PETG que promete una durabilidad extrema sin las dificultades de impresión de los filamentos flexibles tradicionales. El material busca equilibrar la rigidez estructural con una absorción de impactos superior.",
+      "deep_summary_es": "A diferencia del TPU, el G-Flex se puede imprimir en sistemas Bowden con facilidad, lo que lo hace ideal para piezas mecánicas que sufren estrés constante. Es una evolución necesaria del PETG estándar para aplicaciones de uso final.",
       "url": "https://hackaday.com/2026/11/20/how-would-you-break-this-flexible-petg/",
       "source": "Hackaday 3D Printing",
       "published_at": "2026-11-20T19:30:21+00:00",
@@ -401,163 +475,18 @@
       "is_crossover": false,
       "importance": 7,
       "tags": [
-        "PETG",
         "Filamento",
-        "Polímeros",
-        "FDM"
-      ]
-    },
-    {
-      "id": "news-d7e003d628",
-      "type": "news",
-      "title_es": "La Universidad de Maguncia reduce costes y plazos de entrega fabricando utillaje de PEEK con la HT90",
-      "original_title": "Johannes Gutenberg University Mainz cuts lab costs and lead times with the HT90",
-      "summary_es": "El grupo Streb en la Universidad Johannes Gutenberg utiliza una impresora Prusa Pro HT90 para imprimir material de laboratorio en PEEK, recortando tiempos muertos frente al mecanizado tradicional de plásticos técnicos.",
-      "deep_summary_es": "El uso de impresoras de alta temperatura como la HT90 acerca la fabricación de piezas de grado técnico a entornos académicos e investigación, evitando la dependencia de proveedores externos costosos.",
-      "url": "https://blog.prusa3d.com/jgu-mainz-cuts-lab-costs-with-the-ht90/",
-      "source": "Prusa Research Blog",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "image": "https://assets.prusa3d.com/cdn-cgi/image/trim.left=3,trim.top=0,trim.width=1920,trim.height=894,width=698,height=325,fit=cover,quality=85,format=auto/https://storage.googleapis.com/prusa3d-content-prod-14e8-asset-manager-prod/e5e5ccd1-a73a-4e4e-98cf-49bab65c05b8.jpg",
-      "categories": [
-        "fdm"
-      ],
-      "primary_category": "fdm",
-      "is_crossover": false,
-      "importance": 6,
-      "tags": [
-        "PEEK",
-        "Prusa",
-        "Laboratorio",
-        "FDM"
-      ]
-    },
-    {
-      "id": "news-594df4be37",
-      "type": "news",
-      "title_es": "Desarrollan absorbentes de humedad de gel de sílice impresos en 3D que regeneran a baja temperatura",
-      "original_title": "3D Printed Silica Gel Moisture Absorber Regenerates at 45°C",
-      "summary_es": "Investigadores de la Universidad de Córdoba han recubierto piezas poliméricas impresas en 3D con gel de sílice, logrando un componente desecante capaz de secarse con aire a tan solo 45 ºC.",
-      "deep_summary_es": "Este avance combina la versatilidad geométrica de la extrusión de polímeros con recubrimientos funcionales para optimizar sistemas pasivos de control higrométrico en electrónica o almacenamiento.",
-      "url": "https://3dprintingindustry.com/news/3d-printed-silica-gel-moisture-absorber-regenerates-at-45c-290321/",
-      "source": "3D Printing Industry",
-      "published_at": "2026-12-15T13:35:00+00:00",
-      "image": "https://3dprintingindustry.com/app/uploads/2026/12/silica.jpg",
-      "categories": [
-        "fdm"
-      ],
-      "primary_category": "fdm",
-      "is_crossover": false,
-      "importance": 6,
-      "tags": [
-        "Polímeros",
-        "Aplicaciones",
-        "FDM",
-        "Investigación"
-      ]
-    },
-    {
-      "id": "news-fa9e11bfb0",
-      "type": "news",
-      "title_es": "Arrancan las votaciones para elegir a la startup de fabricación aditiva del año 2026 en 3Dnatives",
-      "original_title": "3Dnatives’ 2026 Startup of the Year: Vote for Your Favorite!",
-      "summary_es": "El medio especializado 3Dnatives ha abierto el plazo para votar a las empresas emergentes más disruptivas del sector, destacando proyectos que van desde baterías con geometrías optimizadas hasta nuevos materiales.",
-      "deep_summary_es": "Este tipo de reconocimientos visibiliza el tejido de hardware y deep-tech que impulsa la adopción de la fabricación aditiva en sectores industriales más allá del prototipado rápido.",
-      "url": "https://www.3dnatives.com/en/3dnatives-startup-2026-10122026/",
-      "source": "3DNatives",
-      "published_at": "2026-12-09T23:01:34+00:00",
-      "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/startup-of-the-year.jpg",
-      "categories": [
-        "fdm",
-        "emprendimiento"
-      ],
-      "primary_category": "emprendimiento",
-      "is_crossover": true,
-      "importance": 6,
-      "tags": [
-        "Startups",
-        "Fabricación Aditiva",
-        "Innovación"
-      ]
-    },
-    {
-      "id": "news-0eb3c154d5",
-      "type": "news",
-      "title_es": "Cómo ETT Verpackungstechnik ahorró 45.000 horas de trabajo gracias a la impresión 3D",
-      "original_title": "How ETT Saved 45000 Hours with 3D Printing",
-      "summary_es": "La empresa alemana de maquinaria de embalaje ETT ha reportado un ahorro masivo de tiempo en cinco años utilizando impresoras Prusa para la creación rápida de prototipos funcionales y utillajes en planta.",
-      "deep_summary_es": "El caso ilustra el impacto directo del hardware de escritorio fiable en entornos industriales medianos, donde la fabricación interna de piezas personalizadas elimina cuellos de botella logísticos.",
-      "url": "https://blog.prusa3d.com/how-ett-saved-45000-hours-with-3d-printing/",
-      "source": "Prusa Research Blog",
-      "published_at": "2026-11-30T15:19:08+00:00",
-      "image": "https://assets.prusa3d.com/cdn-cgi/image/trim.left=79,trim.top=0,trim.width=1238,trim.height=650,width=698,height=325,fit=cover,quality=85,format=auto/https://storage.googleapis.com/prusa3d-content-prod-14e8-asset-manager-prod/63064642-cabf-4c97-b737-78746bd88fb3.jpg",
-      "categories": [
-        "fdm"
-      ],
-      "primary_category": "fdm",
-      "is_crossover": false,
-      "importance": 6,
-      "tags": [
-        "Prusa",
-        "Prototipado",
-        "Industria",
-        "FDM"
-      ]
-    },
-    {
-      "id": "news-7496aa1a34",
-      "type": "news",
-      "title_es": "Explorando los límites de las mejoras de cámara en impresoras 3D modernas",
-      "original_title": "Camera Upgrades for 3D Printers",
-      "summary_es": "Un análisis técnico detalla las modificaciones extremas realizadas sobre una Prusa Core One, aprovechando que el hardware y el firmware de código abierto permiten integrar mejoras de monitorización y control de calidad.",
-      "deep_summary_es": "La facilidad para hackear y actualizar impresoras basadas en arquitecturas abiertas sigue siendo un pilar fundamental para makers y laboratorios de ingeniería que buscan visión artificial local.",
-      "url": "https://hackaday.com/2026/11/25/camera-upgrades-for-3d-printers/",
-      "source": "Hackaday 3D Printing",
-      "published_at": "2026-11-26T00:00:27+00:00",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/prusa-camera-main.jpg?w=800",
-      "categories": [
-        "fdm"
-      ],
-      "primary_category": "fdm",
-      "is_crossover": false,
-      "importance": 6,
-      "tags": [
-        "Core One",
-        "Open Source",
-        "Hardware",
-        "FDM"
-      ]
-    },
-    {
-      "id": "news-621757b239",
-      "type": "news",
-      "title_es": "Printable Racks permite diseñar soportes modulares para armarios de homelab directamente en el navegador",
-      "original_title": "Printable Homelab Racks You Can Design In A Browser",
-      "summary_es": "Una nueva herramienta web facilita la configuración paramétrica y la exportación de modelos 3D orientados a organizar pequeños equipos de red y servidores domésticos en formatos de 10 pulgadas.",
-      "deep_summary_es": "La parametrización web democratiza el diseño mecánico a medida, permitiendo a los usuarios obtener archivos optimizados para FDM sin necesidad de dominar software CAD complejo.",
-      "url": "https://hackaday.com/2026/11/20/printable-homelab-racks-you-can-design-in-a-browser/",
-      "source": "Hackaday 3D Printing",
-      "published_at": "2026-11-21T06:00:12+00:00",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/Screenshot-2026-11-19-231530-e1795090603933.png?w=800",
-      "categories": [
-        "fdm"
-      ],
-      "primary_category": "fdm",
-      "is_crossover": false,
-      "importance": 6,
-      "tags": [
-        "Homelab",
-        "CAD Web",
-        "Paramétrico",
-        "FDM"
+        "PETG",
+        "Materiales"
       ]
     },
     {
       "id": "news-1d6f6d1e50",
       "type": "news",
-      "title_es": "Los bomberos de Praga utilizan la impresión 3D para fabricar equipos de emergencia a medida",
+      "title_es": "Bomberos de Praga utilizan la Prusa CORE One para equipos de emergencia",
       "original_title": "How Firefighters Use 3D Printing to Save Lives, Time and Money",
-      "summary_es": "El cuerpo de bomberos de Praga emplea una impresora Prusa CORE One L para producir herramientas personalizadas, reducir costes de mantenimiento y acelerar las reparaciones de su material crítico.",
-      "deep_summary_es": "La capacidad de respuesta in situ ante roturas mecánicas demuestra la utilidad táctica de la fabricación aditiva en servicios de emergencia y mantenimiento crítico.",
+      "summary_es": "El cuerpo de bomberos ha integrado la impresión 3D para fabricar piezas de repuesto críticas y herramientas personalizadas. El uso de la CORE One les permite obtener piezas funcionales de forma rápida y económica.",
+      "deep_summary_es": "Este caso de uso subraya la fiabilidad de la nueva arquitectura CoreXY de Prusa en entornos profesionales exigentes. La capacidad de imprimir materiales técnicos in situ salva vidas al reducir el tiempo de inactividad del equipo.",
       "url": "https://blog.prusa3d.com/how-firefighters-use-3d-printing-to-save-lives-time-and-money_138620/",
       "source": "Prusa Research Blog",
       "published_at": "2026-10-30T12:32:02+00:00",
@@ -567,321 +496,117 @@
       ],
       "primary_category": "fdm",
       "is_crossover": false,
+      "importance": 7,
+      "tags": [
+        "Prusa CORE One",
+        "Casos de Uso",
+        "Mantenimiento"
+      ]
+    },
+    {
+      "id": "news-d406230253",
+      "type": "news",
+      "title_es": "Amaero entra en los índices Russell 3000 y 2000 tras su éxito en Nasdaq",
+      "original_title": "Amaero announces Russell 3000 and Russell 2000 inclusion",
+      "summary_es": "El fabricante de polvo metálico Amaero ha sido incluido en los principales índices bursátiles, consolidando su posición financiera. Esto facilitará la captación de capital para expandir su capacidad productiva.",
+      "deep_summary_es": "Aunque se centran en metal, su éxito es un indicador de la madurez de la industria de fabricación aditiva en los mercados financieros. La estabilidad de los proveedores de material es clave para todo el ecosistema.",
+      "url": "https://3dprintingindustry.com/news/amaero-announces-russell-3000-and-russell-2000-inclusion-290456/",
+      "source": "3D Printing Industry",
+      "published_at": "2026-12-17T10:50:22+00:00",
+      "image": "https://3dprintingindustry.com/app/uploads/2025/05/Refractory-Powders.jpg",
+      "categories": [
+        "fdm",
+        "emprendimiento"
+      ],
+      "primary_category": "emprendimiento",
+      "is_crossover": true,
       "importance": 6,
       "tags": [
-        "CORE One",
-        "Reparaciones",
-        "FDM",
-        "Uso Real"
+        "Nasdaq",
+        "Materiales",
+        "Finanzas"
       ]
     },
     {
-      "id": "news-a215fcefd1",
+      "id": "news-1434fc71b6",
       "type": "news",
-      "title_es": "Prusament lanza la edición especial PLA Ultraglow Orange para celebrar su octavo aniversario",
-      "original_title": "Prusament PLA Ultraglow Orange LE 2026: A Glowing Birthday Edition to Celebrate Our 8th Anniversary",
-      "summary_es": "Prusa Research ha anunciado una tirada limitada de su filamento PLA con propiedades fosforescentes hiperbrillantes con motivo de los ocho años de su división de fabricación de filamentos.",
-      "deep_summary_es": "Más allá del coleccionismo, este tipo de lanzamientos ponen de relieve la madurez comercial de los fabricantes de filamento open-source que controlan rigurosamente las tolerancias de extrusión.",
-      "url": "https://blog.prusa3d.com/prusament-pla-ultraglow-orange-le-2026-a-glowing-birthday-edition-to-celebrate-our-8th-anniversary/",
-      "source": "Prusa Research Blog",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "image": "https://assets.prusa3d.com/cdn-cgi/image/trim.left=0,trim.top=0,trim.width=1396,trim.height=650,width=698,height=325,fit=cover,quality=85,format=auto/https://storage.googleapis.com/prusa3d-content-prod-14e8-asset-manager-prod/b3f47475-2c9d-4bce-b0fc-f5b4221a8c6c.jpg",
+      "title_es": "Demostrador mecánico de CoreXY: Comprendiendo la cinemática",
+      "original_title": "Printable CoreXY Demo Shows You The Ropes",
+      "summary_es": "Un nuevo diseño educativo permite visualizar cómo el movimiento coordinado de dos motores se traduce en desplazamientos X e Y en sistemas CoreXY. Es una herramienta esencial para entender la mecánica de las impresoras modernas.",
+      "deep_summary_es": "La cinemática CoreXY es superior en velocidad pero compleja de depurar. Este tipo de proyectos open-source ayuda a los desarrolladores de hardware a optimizar la tensión de las correas y la alineación de los motores.",
+      "url": "https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/",
+      "source": "Hackaday 3D Printing",
+      "published_at": "2026-12-10T00:00:38+00:00",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/3dpxy_feat.jpg?w=800",
       "categories": [
         "fdm"
       ],
       "primary_category": "fdm",
       "is_crossover": false,
-      "importance": 5,
+      "importance": 6,
       "tags": [
-        "PLA",
-        "Filamento",
-        "Prusa",
-        "FDM"
+        "Cinemática",
+        "CoreXY",
+        "Educación"
       ]
     },
     {
-      "id": "news-16861266d6",
+      "id": "news-f28fe3ebc5",
       "type": "news",
-      "title_es": "Convocados los Printables Awards 2026 para premiar el mejor diseño de modelos 3D",
-      "original_title": "Printables Awards 2026: Celebrating the Best in 3D Printable Design!",
-      "summary_es": "Prusa Research ha lanzado una nueva edición de sus premios anuales al diseño imprimible en 3D, ofreciendo más de 18.500 dólares en premios que incluyen impresoras de la marca.",
-      "deep_summary_es": "Incentivar a la comunidad de creadores mantiene activo el ecosistema de repositorios de modelos abiertos, impulsando estándares de diseño optimizados específicamente para impresión FDM.",
-      "url": "https://blog.prusa3d.com/printables-awards-2026-celebrating-the-best-in-3d-printable-design/",
-      "source": "Prusa Research Blog",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "image": "https://assets.prusa3d.com/cdn-cgi/image/trim.left=0,trim.top=0,trim.width=1731,trim.height=909,width=698,height=325,fit=cover,quality=85,format=auto/https://storage.googleapis.com/prusa3d-content-prod-14e8-asset-manager-prod/f503af6c-3e4c-498d-bb67-3e2628f8992d.png",
+      "title_es": "La simbiosis entre el Stop Motion moderno y la impresión 3D",
+      "original_title": "Stop Motion and Modern 3D Printing",
+      "summary_es": "Estudios como LAIKA están utilizando granjas de impresión 3D masivas para crear miles de expresiones faciales y componentes de personajes. La fabricación aditiva ha revitalizado una técnica tradicional mediante la precisión digital.",
+      "deep_summary_es": "El uso de resinas y filamentos especializados permite una consistencia de color y forma que antes era imposible manualmente. Es un ejemplo perfecto de cómo la tecnología FDM y PolyJet se integran en flujos de trabajo creativos de alto nivel.",
+      "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+      "source": "Hackaday 3D Printing",
+      "published_at": "2026-12-06T12:00:00+00:00",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Inside-LAIKA-Studios-3D-Printing-Factory-4-16-screenshot.png?w=800",
       "categories": [
         "fdm"
       ],
       "primary_category": "fdm",
       "is_crossover": false,
-      "importance": 5,
+      "importance": 6,
       "tags": [
-        "Printables",
-        "Diseño 3D",
-        "Comunidad",
-        "FDM"
+        "Animación",
+        "Cine",
+        "Creatividad"
+      ]
+    },
+    {
+      "id": "news-8c96f62308",
+      "type": "news",
+      "title_es": "La persistencia del 'Cold Email': Cómo un estudiante se convirtió en el empleado #2",
+      "original_title": "How Daniel Zeltser cold-emailed his way to employee #2 at Beacon Health",
+      "summary_es": "La historia de Daniel Zeltser en Beacon Health resalta la importancia de la proactividad en el ecosistema startup. Un correo en frío y un seguimiento constante le permitieron entrar en una empresa tecnológica en fase temprana.",
+      "deep_summary_es": "Para los indie makers y emprendedores, este caso valida que el talento y la insistencia siguen siendo activos críticos. En un mundo dominado por algoritmos, el contacto humano directo sigue abriendo puertas.",
+      "url": "https://www.ycombinator.com/blog/how-daniel-zeltser-cold-emailed-his-way-to-employee-2-at-beacon-health/",
+      "source": "Y Combinator Blog",
+      "published_at": "2026-11-25T06:20:57+00:00",
+      "image": "https://www.ycombinator.com/blog/content/images/2026/11/d1.jpg",
+      "categories": [
+        "emprendimiento"
+      ],
+      "primary_category": "emprendimiento",
+      "is_crossover": false,
+      "importance": 6,
+      "tags": [
+        "Networking",
+        "Startup",
+        "Carrera"
       ]
     }
   ],
   "papers": [
     {
-      "id": "paper-f5d67d3527",
-      "type": "paper",
-      "title_es": "Inteligencia Artificial para Modelado y Simulación en Gemelos Digitales",
-      "original_title": "Artificial Intelligence for Modeling and Simulation in Digital Twins",
-      "summary_es": "Explora el uso de técnicas avanzadas de inteligencia artificial para mejorar la fidelidad predictiva y operativa de los gemelos digitales industriales. Analiza arquitecturas de modelado híbrido que combinan simulación física con aprendizaje automático en tiempo real. Su enfoque resulta clave para la automatización avanzada y el control de procesos en manufactura inteligente.",
-      "problem_es": "La discrepancia entre los modelos físicos tradicionales y el comportamiento real de los sistemas complejos en entornos de fabricación.",
-      "method_es": "Integración de modelos de aprendizaje automático con simulaciones basadas en física para gemelos digitales.",
-      "takeaway_es": "Permite crear réplicas virtuales altamente precisas para optimizar procesos de producción y anticipar fallos operativos.",
-      "url": "http://arxiv.org/abs/2602.19390",
-      "pdf_url": "https://arxiv.org/pdf/2602.19390",
-      "source": "arXiv",
-      "paper_code": "DOI:10.1007/978-3-032-22648-8_5",
-      "authors": [
-        "Philipp Zech",
-        "István Dávid"
-      ],
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "categories": [
-        "fdm",
-        "ia"
-      ],
-      "primary_category": "ia",
-      "is_crossover": true,
-      "importance": 9,
-      "tags": [
-        "Gemelos Digitales",
-        "IA",
-        "Simulación"
-      ]
-    },
-    {
-      "id": "paper-d5170cfccb",
-      "type": "paper",
-      "title_es": "Exploración de las Capacidades del Tratamiento con Plasma de Argón para Mejorar la Imprimibilidad de Filamentos de PLA",
-      "original_title": "Exploring the Ar-plasma treatment capabilities for enhancing PLA filament 3D printability",
-      "summary_es": "Investiga la modificación superficial de filamentos de ácido poliláctico mediante descargas de plasma a presión atmosférica con gas argón, logrando mejoras significativas en la mojabilidad y adhesión sin causar daños térmicos al polímero.",
-      "problem_es": "La baja adhesión interfacial y la limitada mojabilidad de los polímeros estándar utilizados en fabricación aditiva FDM.",
-      "method_es": "Tratamiento superficial con plasma de argón a presión atmosférica evaluado mediante análisis eléctrico, óptico y espectroscópico.",
-      "takeaway_es": "Optimiza la calidad de impresión y la resistencia interlaminar de piezas impresas en 3D mediante acondicionamiento previo del filamento.",
-      "url": "https://doi.org/10.59277/romrepphys.2026.78.407",
-      "pdf_url": "https://doi.org/10.59277/romrepphys.2026.78.407",
-      "source": "Romanian Reports in Physics",
-      "paper_code": "DOI:10.59277/romrepphys.2026.78.407",
-      "authors": [
-        "B. D. TATARCAN",
-        "C. Agheorghiesei",
-        "Andrei Vasile Nastuta"
-      ],
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "categories": [
-        "fdm"
-      ],
-      "primary_category": "fdm",
-      "is_crossover": false,
-      "importance": 9,
-      "tags": [
-        "FDM",
-        "PLA",
-        "Plasma",
-        "Polímeros"
-      ]
-    },
-    {
-      "id": "paper-6f55cd0354",
-      "type": "paper",
-      "title_es": "Precisión Dimensional y Metrología en la Extrusión de Materiales de Polímeros Técnicos: Una Revisión Sistemática",
-      "original_title": "DIMENSIONAL ACCURACY AND METROLOGY IN MATERIAL EXTRUSION OF TECHNICAL POLYMERS: A SCOPING REVIEW OF COMPENSATION AND VALIDATION",
-      "summary_es": "Analiza mediante la metodología PRISMA-ScR el estado actual de la metrología, compensación dimensional y validación en la extrusión de polímeros técnicos (MEX/FDM), revelando una alta carencia de trazabilidad metrológica estandarizada en la literatura.",
-      "problem_es": "La escasez de rigor metrológico y la falta de ciclos completos de corrección y validación dimensional en la impresión 3D FDM.",
-      "method_es": "Revisión de alcance sistemática de estudios primarios indexados entre 2020 y 2026 enfocados en control dimensional de piezas impresas.",
-      "takeaway_es": "Establece directrices críticas para mejorar la precisión geométrica y la validación industrial de componentes fabricados por extrusión.",
-      "url": "https://doi.org/10.5281/zenodo.25064590",
-      "pdf_url": "https://zenodo.org/records/25064591/files/Paul_Alin_NECSA.pdf",
-      "source": "Zenodo (CERN European Organization for N",
-      "paper_code": "DOI:10.5281/zenodo.25064590",
-      "authors": [
-        "Academic Journal of Manufacturing Engineering"
-      ],
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "categories": [
-        "fdm"
-      ],
-      "primary_category": "fdm",
-      "is_crossover": false,
-      "importance": 9,
-      "tags": [
-        "FDM",
-        "Metrología",
-        "Precisión Dimensional",
-        "Polímeros"
-      ]
-    },
-    {
-      "id": "paper-bceccd3b10",
-      "type": "paper",
-      "title_es": "Destilación de Instrucciones para la Clasificación de Lanzamientos de Startups: LLMs como Filtro Preliminar Escalable",
-      "original_title": "Instruction Distillation for Startup Pitch Ranking: LLMs as a Scalable First-Pass Filter",
-      "summary_es": "Demuestra que los modelos de lenguaje grandes pueden aprender y replicar los criterios implícitos de comités expertos en capital de riesgo a partir de un pequeño conjunto de reseñas históricas, sirviendo como filtros automatizados muy precisos.",
-      "problem_es": "El cuello de botella que representan los comités de expertos al evaluar grandes volúmenes de propuestas en fases tempranas de inversión.",
-      "method_es": "Extracción y destilación de criterios de evaluación de inversores mediante instrucciones estructuradas aplicadas a LLMs.",
-      "takeaway_es": "Ofrece a los fondos de inversión y aceleradoras una herramienta basada en IA para estandarizar y agilizar el filtrado de startups.",
-      "url": "https://arxiv.org/abs/2612.14092v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.14092v1.pdf",
-      "source": "arXiv",
-      "paper_code": "arXiv:2612.14092v1",
-      "authors": [
-        "Mikhail L. Arbuzov",
-        "Lee Mosbacker"
-      ],
-      "published_at": "2026-12-08T23:34:42+00:00",
-      "categories": [
-        "ia"
-      ],
-      "primary_category": "emprendimiento",
-      "is_crossover": false,
-      "importance": 9,
-      "tags": [
-        "Emprendimiento",
-        "LLM",
-        "Inversión"
-      ]
-    },
-    {
-      "id": "paper-cc3127e5ff",
-      "type": "paper",
-      "title_es": "ReSight: Seguimiento Basado en Agentes para la Segmentación Referencial de Objetos en Video",
-      "original_title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-      "summary_es": "Introduce un marco agéntico sin necesidad de reentrenamiento que equipa a modelos multimodales grandes con herramientas de inspección visual, edición de máscaras y memoria escrita para rastrear objetos descritos en lenguaje natural a través de videos.",
-      "problem_es": "La pérdida de identidad y la propagación de errores de seguimiento en objetos visuales complejos durante secuencias de video prolongadas.",
-      "method_es": "Arquitectura de agentes autónomos que combinan análisis visual, propagación de seguimiento y memoria textual editable en LLMs.",
-      "takeaway_es": "Ofrece un sistema robusto de visión artificial aplicable al monitoreo automatizado de procesos industriales en tiempo real.",
-      "url": "https://arxiv.org/abs/2612.25148v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25148v1.pdf",
-      "source": "arXiv",
-      "paper_code": "arXiv:2612.25148v1",
-      "authors": [
-        "Ardalan Aryashad",
-        "Parsa Razmara",
-        "Tina Khezresmaeilzadeh",
-        "Sajjad Ghiasvand"
-      ],
-      "published_at": "2026-12-15T18:59:39+00:00",
-      "categories": [
-        "ia"
-      ],
-      "primary_category": "ia",
-      "is_crossover": false,
-      "importance": 8,
-      "tags": [
-        "Visión Artificial",
-        "Agentes IA",
-        "Segmentación"
-      ]
-    },
-    {
-      "id": "paper-8487f35251",
-      "type": "paper",
-      "title_es": "CPGLM: Un Flujo de Trabajo Agéntico para la Redacción de Guías de Práctica Clínica con Contexto de Diferencia Mínima Importante",
-      "original_title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
-      "summary_es": "Presenta un prototipo agéntico independiente del modelo para automatizar la búsqueda, síntesis de evidencia y redacción de guías clínicas estructuradas, reduciendo el riesgo de alucinaciones y facilitando la trazabilidad de las recomendaciones.",
-      "problem_es": "La alta carga de trabajo y el riesgo de opacidad o alucinaciones al utilizar modelos de lenguaje sin restricciones en la redacción médica.",
-      "method_es": "Tubería agéntica guiada por criterios PICO que conecta la extracción de ensayos clínicos con la generación verificable de recomendaciones.",
-      "takeaway_es": "Demuestra la aplicabilidad de flujos agénticos estructurados para la síntesis automatizada de conocimiento experto complejo.",
-      "url": "https://arxiv.org/abs/2612.25099v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.25099v1.pdf",
-      "source": "arXiv",
-      "paper_code": "arXiv:2612.25099v1",
-      "authors": [
-        "Xuan Zhong Feng",
-        "Keying Lyu",
-        "Anas H. Alzahrani"
-      ],
-      "published_at": "2026-12-15T18:44:49+00:00",
-      "categories": [
-        "ia"
-      ],
-      "primary_category": "ia",
-      "is_crossover": false,
-      "importance": 8,
-      "tags": [
-        "Agentes IA",
-        "Automatización",
-        "Procesamiento de Informa"
-      ]
-    },
-    {
-      "id": "paper-5f04438705",
-      "type": "paper",
-      "title_es": "Desarrollo de un Dispositivo Automático para la Clasificación de Residuos Domésticos",
-      "original_title": "DEVELOPMENT OF AN AUTOMATIC DEVICE FOR SORTING HOUSEHOLD WASTE",
-      "summary_es": "Presenta el diseño y prototipado de un sistema automatizado de reciclaje que integra fabricación aditiva para piezas mecánicas personalizadas y un módulo de visión artificial basado en MATLAB. El proyecto demuestra con éxito el ciclo completo desde el diseño CAD hasta la validación de un dispositivo mecatrónico funcional.",
-      "problem_es": "La baja eficiencia y alta subjetividad en la separación manual de residuos a nivel de consumo doméstico.",
-      "method_es": "Combinación de impresión 3D FDM, sensores mecatrónicos y clasificación mediante redes neuronales profundas.",
-      "takeaway_es": "Facilita la integración rápida de prototipos funcionales y sistemas inteligentes embebidos de bajo costo.",
-      "url": "https://doi.org/10.5281/zenodo.25064790",
-      "pdf_url": "https://zenodo.org/records/25064790/files/Samira_M_2.pdf",
-      "source": "Zenodo (CERN European Organization for N",
-      "paper_code": "DOI:10.5281/zenodo.25064789",
-      "authors": [
-        "Academic Journal of Manufacturing Engineering"
-      ],
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "categories": [
-        "fdm",
-        "ia"
-      ],
-      "primary_category": "fdm",
-      "is_crossover": true,
-      "importance": 8,
-      "tags": [
-        "FDM",
-        "Visión Artificial",
-        "Prototipado"
-      ]
-    },
-    {
-      "id": "paper-03acc1b1e1",
-      "type": "paper",
-      "title_es": "Acceso a Conocimiento Técnico en Fabricación Inteligente Mediante RAG Consciente de Recursos",
-      "original_title": "Resource-aware retrieval-augmented technical knowledge access for smart manufacturing: quality-latency trade-offs and configuration search on a full-factorial benchmark",
-      "summary_es": "Evalúa exhaustivamente múltiples combinaciones de modelos locales de lenguaje, fragmentación de datos y parámetros de recuperación utilizando manuales de impresoras 3D como banco de pruebas. Utiliza algoritmos evolutivos para encontrar configuraciones óptimas que maximicen la precisión factual minimizando la latencia.",
-      "problem_es": "El alto costo computacional y la baja precisión técnica al consultar manuales de fabricación complejos mediante sistemas RAG estándar.",
-      "method_es": "Evaluación sistemática de 960 configuraciones RAG sobre hardware local y optimización mediante algoritmos genéticos.",
-      "takeaway_es": "Optimiza la implementación de asistentes de IA locales para ingenieros y operadores basados en documentación técnica de manufactura.",
-      "url": "https://doi.org/10.1007/s00170-026-19693-z",
-      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00170-026-19693-z.pdf",
-      "source": "The International Journal of Advanced Ma",
-      "paper_code": "DOI:10.1007/s00170-026-19693-z",
-      "authors": [
-        "Adam Michael Altenbuchner",
-        "Patrick Paul Tobias Kahl",
-        "Bsher Karbouj",
-        "Richard Matthias Hartisch"
-      ],
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "categories": [
-        "ia"
-      ],
-      "primary_category": "ia",
-      "is_crossover": false,
-      "importance": 8,
-      "tags": [
-        "RAG",
-        "LLM",
-        "Fabricación Inteligente"
-      ]
-    },
-    {
       "id": "paper-88b29496d7",
       "type": "paper",
-      "title_es": "Desarrollo de un Robot Delta de Cuatro Grados de Libertad Impreso en 3D de Bajo Costo para Educación en Ingeniería",
+      "title_es": "Desarrollo de un robot Delta de bajo coste impreso en 3D como plataforma educativa de ingeniería multidisciplinar",
       "original_title": "Development of a Low-Cost 3D-Printed Four-Degree-of-Freedom Delta Robot as a Multidisciplinary Engineering Education Platform",
-      "summary_es": "Detalla el diseño, fabricación aditiva y control de un robot delta de bajo costo integrado con Raspberry Pi y detección de objetos por cámara. Propone un marco de aprendizaje multidisciplinario que abarca desde la mecánica hasta la visión artificial y la programación de control.",
-      "problem_es": "El elevado costo de las plataformas robóticas industriales utilizadas en la enseñanza de ingeniería multidisciplinaria.",
-      "method_es": "Fabricación FDM de componentes mecánicos, integración con motores paso a paso y control guiado por visión por computador.",
-      "takeaway_es": "Proporciona una plataforma abierta y económica para validar conceptos avanzados de robótica, manufactura y automatización.",
+      "summary_es": "Este trabajo detalla la creación de un robot delta de 4 grados de libertad utilizando componentes fabricados por extrusión de filamento y controlados mediante visión artificial. Integra motores paso a paso con retroalimentación y una Raspberry Pi para realizar operaciones complejas de manipulación guiadas por cámara.",
+      "problem_es": "La falta de plataformas educativas accesibles que integren diseño mecánico, fabricación aditiva, control y visión artificial en un solo sistema.",
+      "method_es": "Se utiliza fabricación FDM para la estructura mecánica y algoritmos de visión artificial para la detección y manipulación de objetos en tiempo real.",
+      "takeaway_es": "Demuestra que la combinación de impresión 3D y visión por computadora permite crear sistemas robóticos funcionales y precisos a una fracción del coste industrial.",
       "url": "https://arxiv.org/abs/2612.22352v1",
       "pdf_url": "https://arxiv.org/pdf/2612.22352v1.pdf",
       "source": "arXiv",
@@ -899,22 +624,344 @@
       ],
       "primary_category": "fdm",
       "is_crossover": true,
+      "importance": 10,
+      "tags": [
+        "FDM",
+        "Visión Artificial",
+        "Robótica",
+        "Educación"
+      ]
+    },
+    {
+      "id": "paper-23397b698c",
+      "type": "paper",
+      "title_es": "CyberMaze: Creación automática de escenarios CTF multi-host para agentes de IA",
+      "original_title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "summary_es": "Presenta un framework que convierte entornos vulnerables en desafíos de 'Capturar la Bandera' (CTF) para evaluar agentes de IA en pruebas de penetración. El sistema permite analizar cómo los agentes combinan exploración, explotación y backtracking en topologías de red complejas.",
+      "problem_es": "La falta de entornos de prueba realistas para evaluar la capacidad de razonamiento y estrategia de los agentes de IA en ciberseguridad.",
+      "method_es": "Automatización de la configuración de escenarios multi-host y recolección de trazas de ejecución de modelos como DeepSeek V4.1.",
+      "takeaway_es": "Es fundamental para el desarrollo de agentes de IA autónomos capaces de realizar auditorías de seguridad complejas y seguras.",
+      "url": "https://arxiv.org/abs/2612.27096v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27096v1.pdf",
+      "source": "arXiv",
+      "paper_code": "arXiv:2612.27096v1",
+      "authors": [
+        "Giovanni Dettori",
+        "Matteo Boffa",
+        "Danilo Giordano",
+        "Marco Mellia"
+      ],
+      "published_at": "2026-12-16T18:10:16+00:00",
+      "categories": [
+        "ia"
+      ],
+      "primary_category": "ia",
+      "is_crossover": false,
+      "importance": 9,
+      "tags": [
+        "IA",
+        "Ciberseguridad",
+        "Agentes",
+        "Razonamiento"
+      ]
+    },
+    {
+      "id": "paper-3694b255e4",
+      "type": "paper",
+      "title_es": "Influencia del estearato de calcio en el comportamiento reológico y la procesabilidad del ácido poliláctico (PLA) para impresión 3D",
+      "original_title": "Influence of calcium stearate on the rheological behavior and processability of poly(lactic acid) for 3D printing",
+      "summary_es": "El estudio analiza cómo la adición de estearato de calcio actúa como un agente de procesamiento para mejorar el flujo del fundido en filamentos de PLA sin degradar sus propiedades moleculares. Se evaluaron parámetros críticos como el índice de fluidez (MFI) y la estabilidad térmica para optimizar la extrusión FDM.",
+      "problem_es": "La dificultad de controlar el flujo del fundido en el PLA durante la impresión 3D sin provocar la degradación térmica del polímero.",
+      "method_es": "Se prepararon mezclas de PLA con estearato de calcio mediante un reómetro de torque y se caracterizaron mediante GPC, TGA y DSC antes de la extrusión del filamento.",
+      "takeaway_es": "El uso de estearato de calcio permite una impresión más fluida y estable, manteniendo la integridad estructural de las piezas impresas.",
+      "url": "https://doi.org/10.1007/s00289-026-06852-1",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00289-026-06852-1.pdf",
+      "source": "Polymer Bulletin",
+      "paper_code": "DOI:10.1007/s00289-026-06852-1",
+      "authors": [
+        "Jéssica Sant'Anna da Cruz",
+        "Lara Murakava",
+        "Alcione Alves de Freitas",
+        "Antony Felipe Barreto Barbosa"
+      ],
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "categories": [
+        "fdm"
+      ],
+      "primary_category": "fdm",
+      "is_crossover": false,
+      "importance": 9,
+      "tags": [
+        "FDM",
+        "PLA",
+        "Reología",
+        "Materiales"
+      ]
+    },
+    {
+      "id": "paper-6b23bf7336",
+      "type": "paper",
+      "title_es": "Metamaterial piezoeléctrico avanzado para el monitoreo de salud de alta sensibilidad del ligamento cruzado anterior",
+      "original_title": "Advanced Catenary‐Architected Piezoelectric Metamaterial for High‐Sensitivity Health Monitoring of Anterior Cruciate Ligament",
+      "summary_es": "Desarrollo de un sensor wearable basado en polímeros piezoeléctricos con una arquitectura de metamaterial inspirada en la catenaria. Utiliza el flujo de corte inducido por la extrusión para alinear dipolos y mejorar la respuesta eléctrica ante deformaciones mecánicas.",
+      "problem_es": "La baja sensibilidad y falta de conformidad mecánica de los sensores piezoeléctricos convencionales en aplicaciones de monitoreo humano.",
+      "method_es": "Integración de una estructura auxética con interacción mesoscópica de nanopartículas de MoS2 procesadas mediante extrusión.",
+      "takeaway_es": "La optimización de los parámetros de extrusión permite crear sensores autoalimentados con una sensibilidad sin precedentes para aplicaciones biomédicas.",
+      "url": "https://doi.org/10.1002/advs.79333",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79333",
+      "source": "Advanced Science",
+      "paper_code": "DOI:10.1002/advs.79333",
+      "authors": [
+        "Zhicheng Li",
+        "Haoran Pei",
+        "Ye Xu",
+        "Xinwen Zhou"
+      ],
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "categories": [
+        "fdm"
+      ],
+      "primary_category": "fdm",
+      "is_crossover": false,
+      "importance": 9,
+      "tags": [
+        "FDM",
+        "Metamateriales",
+        "Sensores",
+        "Piezoelectricidad"
+      ]
+    },
+    {
+      "id": "paper-90ca685956",
+      "type": "paper",
+      "title_es": "CipherFlute: Ocultación de secretos en objetos cotidianos mediante silbatos impresos en 3D decodificables sin equipo especial",
+      "original_title": "CipherFlute: Embedding Secrets in Everyday Objects with 3D-Printed Whistles That Can Be Decoded Without Special Equipment",
+      "summary_es": "Propone un método para codificar información secreta en la geometría interna de silbatos integrados en objetos impresos mediante FDM. La información se recupera analizando el tono acústico producido al soplar, permitiendo un almacenamiento físico de datos fuera de línea.",
+      "problem_es": "La necesidad de almacenar información sensible de forma física y discreta sin depender de medios electrónicos o marcas visuales obvias.",
+      "method_es": "Codificación de datos en la longitud de tubos acústicos impresos sin soportes, utilizando filamentos estándar de FDM.",
+      "takeaway_es": "Representa una aplicación innovadora de la fabricación aditiva para la seguridad física y la esteganografía acústica.",
+      "url": "https://arxiv.org/abs/2612.26205v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26205v1.pdf",
+      "source": "arXiv",
+      "paper_code": "arXiv:2612.26205v1",
+      "authors": [
+        "Kazutaka Kurihara"
+      ],
+      "published_at": "2026-12-16T09:22:12+00:00",
+      "categories": [
+        "fdm"
+      ],
+      "primary_category": "fdm",
+      "is_crossover": false,
+      "importance": 9,
+      "tags": [
+        "FDM",
+        "Seguridad",
+        "Diseño Geométrico",
+        "Acústica"
+      ]
+    },
+    {
+      "id": "paper-d1d9de6ecd",
+      "type": "paper",
+      "title_es": "Compresión sin pérdidas de escalas de expertos NVFP4 para el servicio de modelos MoE de contexto largo",
+      "original_title": "Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving",
+      "summary_es": "Investigación sobre la recuperación de memoria GPU mediante la compresión de las escalas de pesos en arquitecturas Mixture-of-Experts (MoE) de NVIDIA. El método reduce significativamente el uso de memoria, permitiendo un mayor espacio para el caché de claves-valores (KV).",
+      "problem_es": "El alto consumo de memoria de las escalas de expertos en modelos MoE, que limita la capacidad de procesamiento de contextos largos en inferencia.",
+      "method_es": "Implementación de un código de rango de cuatro bits con escapes literales exactos y reconstrucción directa en los kernels de la GPU.",
+      "takeaway_es": "Optimiza drásticamente la eficiencia de los modelos de lenguaje de gran escala, permitiendo manejar más tokens simultáneamente en hardware existente.",
+      "url": "https://arxiv.org/abs/2612.19178v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.19178v1.pdf",
+      "source": "arXiv",
+      "paper_code": "arXiv:2612.19178v1",
+      "authors": [
+        "John Pezzulli"
+      ],
+      "published_at": "2026-12-09T17:05:36+00:00",
+      "categories": [
+        "ia"
+      ],
+      "primary_category": "ia",
+      "is_crossover": false,
+      "importance": 9,
+      "tags": [
+        "IA",
+        "Eficiencia",
+        "GPU",
+        "MoE"
+      ]
+    },
+    {
+      "id": "paper-bceccd3b10",
+      "type": "paper",
+      "title_es": "Destilación de instrucciones para la clasificación de presentaciones de startups: LLMs como filtro escalable de primera fase",
+      "original_title": "Instruction Distillation for Startup Pitch Ranking: LLMs as a Scalable First-Pass Filter",
+      "summary_es": "Este estudio demuestra cómo un modelo de lenguaje puede aprender los criterios implícitos de comités de expertos para evaluar 'pitches' de startups. Mediante la destilación de instrucciones, el LLM logra replicar el juicio humano con una alta correlación, sirviendo como un filtro inicial eficiente.",
+      "problem_es": "El cuello de botella que supone la revisión manual de miles de propuestas de inversión por parte de comités de expertos en etapas tempranas.",
+      "method_es": "Uso de LLMs para extraer criterios y escalas de puntuación a partir de revisiones históricas de expertos sin necesidad de rúbricas explícitas.",
+      "takeaway_es": "Ofrece una herramienta poderosa para el ecosistema emprendedor, automatizando la criba inicial de proyectos con rigor profesional.",
+      "url": "https://arxiv.org/abs/2612.14092v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.14092v1.pdf",
+      "source": "arXiv",
+      "paper_code": "arXiv:2612.14092v1",
+      "authors": [
+        "Mikhail L. Arbuzov",
+        "Lee Mosbacker"
+      ],
+      "published_at": "2026-12-08T23:34:42+00:00",
+      "categories": [
+        "ia",
+        "emprendimiento"
+      ],
+      "primary_category": "emprendimiento",
+      "is_crossover": true,
+      "importance": 9,
+      "tags": [
+        "IA",
+        "Emprendimiento",
+        "LLM",
+        "Venture Capital"
+      ]
+    },
+    {
+      "id": "paper-ef55481ed1",
+      "type": "paper",
+      "title_es": "Mente y mano: Unificando la imaginación visual y el uso de herramientas para el razonamiento visual",
+      "original_title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "summary_es": "Presenta ThinkMorph-MiHa, un modelo que combina la generación interna de imágenes (imaginación) con el uso de herramientas externas para resolver problemas visuales complejos. El modelo aprende a alternar entre ambas rutas según la dificultad de la tarea.",
+      "problem_es": "Los modelos multimodales actuales suelen limitarse a una sola estrategia de razonamiento, fallando cuando la tarea requiere un enfoque híbrido.",
+      "method_es": "Entrenamiento de un modelo unificado en trayectorias que demuestran tanto razonamiento textual como manipulación visual de herramientas.",
+      "takeaway_es": "Avanza hacia una IA con capacidades de razonamiento más humanas, capaces de visualizar soluciones antes de ejecutarlas.",
+      "url": "https://arxiv.org/abs/2612.27115v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27115v1.pdf",
+      "source": "arXiv",
+      "paper_code": "arXiv:2612.27115v1",
+      "authors": [
+        "Xinkun Wang",
+        "Linjie Li",
+        "Jiawei Gu",
+        "Ranjay Krishna"
+      ],
+      "published_at": "2026-12-16T18:20:35+00:00",
+      "categories": [
+        "ia"
+      ],
+      "primary_category": "ia",
+      "is_crossover": false,
+      "importance": 8,
+      "tags": [
+        "IA",
+        "Razonamiento Visual",
+        "Multimodal",
+        "Agentes"
+      ]
+    },
+    {
+      "id": "paper-9feb7cb00c",
+      "type": "paper",
+      "title_es": "CARI: Inducción recursiva consciente de la cadena para un razonamiento visual multi-paso coherente",
+      "original_title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+      "summary_es": "Introduce un nuevo benchmark y un framework de razonamiento recursivo para resolver problemas visuales abstractos que requieren múltiples pasos interdependientes. Utiliza una arquitectura recurrente con parámetros compartidos para propagar reglas a través de la cadena de razonamiento.",
+      "problem_es": "La tendencia de los modelos de IA a realizar emparejamientos de patrones superficiales en lugar de un razonamiento lógico profundo en tareas visuales.",
+      "method_es": "Propuesta del bloque GARI (Gated Attentional Recurrent Induction) que activa operadores de reglas mediante emparejamiento contrastivo.",
+      "takeaway_es": "Proporciona una base sólida para desarrollar sistemas de IA que puedan entender y resolver secuencias lógicas complejas en datos visuales.",
+      "url": "https://arxiv.org/abs/2612.27114v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.27114v1.pdf",
+      "source": "arXiv",
+      "paper_code": "arXiv:2612.27114v1",
+      "authors": [
+        "Chengtai Li",
+        "Huiwen Chen",
+        "Jianfeng Ren",
+        "Ruibin Bai"
+      ],
+      "published_at": "2026-12-16T18:20:30+00:00",
+      "categories": [
+        "ia"
+      ],
+      "primary_category": "ia",
+      "is_crossover": false,
+      "importance": 8,
+      "tags": [
+        "IA",
+        "Razonamiento Abstracto",
+        "Visión Artificial",
+        "Recursión"
+      ]
+    },
+    {
+      "id": "paper-20498787c6",
+      "type": "paper",
+      "title_es": "Mecanismos que rigen la unión entre capas en tintas de acrilato curadas térmicamente para escritura directa de tinta",
+      "original_title": "Mechanisms governing interlayer bonding in highly-filled thermally cured acrylate inks for direct ink writing",
+      "summary_es": "Analiza la relación entre el tiempo de curado de las capas y la robustez mecánica en procesos de extrusión de compuestos termoestables. Aunque el curado rápido mejora la fidelidad geométrica, el estudio revela impactos significativos en la ductilidad del material final.",
+      "problem_es": "El conflicto entre la retención de forma inmediata y la reactividad necesaria entre capas para lograr piezas mecánicamente resistentes en DIW.",
+      "method_es": "Procesamiento de una tinta de acrilato con 62% de carga de partículas mediante escritura directa (DIW) en una cámara calentada.",
+      "takeaway_es": "Proporciona directrices críticas para optimizar la fabricación de compuestos altamente cargados, equilibrando precisión y propiedades mecánicas.",
+      "url": "https://doi.org/10.1039/d6sm00849f",
+      "pdf_url": "https://pubs.rsc.org/sm/article-pdf/doi/10.1039/D6SM00849F/15012991/d6sm00849f.pdf",
+      "source": "Soft Matter",
+      "paper_code": "DOI:10.1039/d6sm00849f",
+      "authors": [
+        "Ray S. Dietzenbach",
+        "Ian Y. Ho",
+        "Kevin J. Decker Ramos",
+        "Anthony Clay"
+      ],
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "categories": [
+        "fdm"
+      ],
+      "primary_category": "fdm",
+      "is_crossover": false,
       "importance": 8,
       "tags": [
         "FDM",
-        "Robótica Delta",
-        "Visión Artificial"
+        "DIW",
+        "Polímeros",
+        "Propiedades Mecánicas"
+      ]
+    },
+    {
+      "id": "paper-f5d67d3527",
+      "type": "paper",
+      "title_es": "Inteligencia Artificial para el modelado y simulación en Gemelos Digitales",
+      "original_title": "Artificial Intelligence for Modeling and Simulation in Digital Twins",
+      "summary_es": "Analiza la convergencia de la IA con la tecnología de gemelos digitales para mejorar la precisión de las simulaciones y el mantenimiento predictivo. Se centra en cómo los modelos de aprendizaje profundo pueden procesar datos en tiempo real para optimizar procesos industriales.",
+      "problem_es": "La dificultad de mantener modelos de simulación actualizados y precisos frente a cambios dinámicos en sistemas físicos complejos.",
+      "method_es": "Integración de arquitecturas de IA para el procesamiento de flujos de datos y la actualización automática de parámetros en gemelos digitales.",
+      "takeaway_es": "Esencial para la industria 4.0, permitiendo una optimización continua y una reducción de fallos en sistemas de fabricación.",
+      "url": "http://arxiv.org/abs/2602.19390",
+      "pdf_url": "https://arxiv.org/pdf/2602.19390",
+      "source": "arXiv",
+      "paper_code": "DOI:10.1007/978-3-032-22648-8_5",
+      "authors": [
+        "Philipp Zech",
+        "István Dávid"
+      ],
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "categories": [
+        "ia"
+      ],
+      "primary_category": "ia",
+      "is_crossover": false,
+      "importance": 8,
+      "tags": [
+        "IA",
+        "Gemelos Digitales",
+        "Simulación",
+        "Industria 4.0"
       ]
     },
     {
       "id": "paper-624480d2d1",
       "type": "paper",
-      "title_es": "Diseño Inverso Neuronal de Relieves Acústicos",
+      "title_es": "Diseño inverso neuronal de relieves acústicos",
       "original_title": "Neural Inverse Design of Acoustic Reliefs",
-      "summary_es": "Propone el reemplazo de solucionadores acústicos tradicionales por modelos subrogados basados en redes neuronales para diseñar difusores acústicos optimizados. Permite co-optimizar la estética visual y el rendimiento acústico de paneles complejos de forma automatizada y diferenciable.",
-      "problem_es": "El coste computacional excesivo (más de cinco horas por panel) de los métodos basados en optimización diferencial para diseño acústico.",
-      "method_es": "Uso de un conjunto de modelos que incluye Vision Transformers y operadores neuronales de Fourier para sustituir simulaciones lentas.",
-      "takeaway_es": "Acelera drásticamente el diseño computacional de geometrías complejas aptas para fabricación y control de ondas.",
+      "summary_es": "Propone el uso de redes neuronales para diseñar difusores acústicos que optimizan la dispersión del sonido mientras mantienen una estética visual específica. Sustituye los simuladores acústicos lentos por sustitutos neuronales rápidos y diferenciables.",
+      "problem_es": "El alto coste computacional de optimizar paneles acústicos que deben cumplir simultáneamente requisitos técnicos y estéticos.",
+      "method_es": "Uso de un conjunto de Vision Transformers y operadores neuronales de Fourier entrenados con 50,000 relieves.",
+      "takeaway_es": "Permite la creación rápida de soluciones acústicas personalizadas mediante IA, aplicables en arquitectura y diseño de interiores.",
       "url": "https://arxiv.org/abs/2612.20825v1",
       "pdf_url": "https://arxiv.org/pdf/2612.20825v1.pdf",
       "source": "arXiv",
@@ -933,20 +980,21 @@
       "is_crossover": false,
       "importance": 8,
       "tags": [
-        "Deep Learning",
-        "Diseño Generativo",
+        "IA",
+        "Diseño Inverso",
+        "Acústica",
         "Optimización"
       ]
     },
     {
       "id": "paper-e7b4649255",
       "type": "paper",
-      "title_es": "Sensores Capacitivos Táctiles y de Proximidad Altamente Estirables Fabricados Aditivamente para Sistemas Robóticos Suaves",
+      "title_es": "Sensores táctiles y de proximidad capacitivos altamente elásticos fabricados aditivamente para sistemas robóticos blandos",
       "original_title": "Highly Stretchable Additively Manufactured Capacitive Proximity and Tactile Sensors for Soft Robotic Systems",
-      "summary_es": "Explora el espacio de diseño y la fabricación aditiva de sensores capacitivos flexibles destinados a la robótica suave y colaborativa. Evalúa la sensibilidad de los pads ante fuerzas normales y deformaciones mecánicas para su futura integración en dedos robóticos.",
-      "problem_es": "La limitación en la flexibilidad y los procesos complejos de fabricación en la integración de sensores tradicionales en sistemas blandos.",
-      "method_es": "Fabricación aditiva de estructuras poliméricas estirables con capacidad de censado capacitivo de proximidad y contacto.",
-      "takeaway_es": "Impulsa la creación de pieles y sensores hápticos personalizados mediante tecnologías de impresión de polímeros flexibles.",
+      "summary_es": "Explora la fabricación de sensores elásticos mediante técnicas aditivas para su integración en dedos robóticos blandos. El estudio profundiza en cómo la deformación del material afecta las mediciones táctiles y de proximidad.",
+      "problem_es": "La necesidad de sensores integrados y personalizables que no comprometan la seguridad y flexibilidad de la robótica blanda.",
+      "method_es": "Fabricación aditiva de estructuras capacitivas elásticas y evaluación de su sensibilidad bajo fuerzas de 1N a 16N.",
+      "takeaway_es": "Facilita la creación de robots colaborativos más seguros y sensibles mediante la integración directa de sensores en el proceso de fabricación.",
       "url": "https://arxiv.org/abs/2612.18760v1",
       "pdf_url": "https://arxiv.org/pdf/2612.18760v1.pdf",
       "source": "arXiv",
@@ -965,20 +1013,21 @@
       "is_crossover": false,
       "importance": 8,
       "tags": [
-        "Fabricación Aditiva",
+        "FDM",
+        "Robótica Blanda",
         "Sensores",
-        "Robótica Suave"
+        "Fabricación Aditiva"
       ]
     },
     {
       "id": "paper-c3fa5e4f98",
       "type": "paper",
-      "title_es": "Evaluación de Decisiones de Extremo Abierto con Modelos de Lenguaje como Entorno de Simulación",
+      "title_es": "Evaluación de la toma de decisiones abierta con LLM como entorno",
       "original_title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
-      "summary_es": "Propone un marco donde los modelos de lenguaje actúan como árbitros y simuladores dinámicos para evaluar decisiones estratégicas complejas y de largo plazo en entornos de negocio y carrera profesional, superando las limitaciones de las reglas rígidas.",
-      "problem_es": "La falta de entornos de simulación realistas basados en reglas estáticas para evaluar decisiones estratégicas complejas en empresas.",
-      "method_es": "Uso de árbitros basados en LLM guiados por expertos en el dominio para simular las consecuencias a largo plazo de decisiones abiertas.",
-      "takeaway_es": "Mejora la planificación estratégica en startups mediante la simulación automatizada de escenarios de negocio inciertos.",
+      "summary_es": "Estudia la capacidad de los LLMs para tomar decisiones a largo plazo en problemas difusos, como estrategias de negocio. Propone el uso de 'árbitros LLM' guiados por expertos para simular resultados de forma más realista que las reglas rígidas tradicionales.",
+      "problem_es": "La limitación de los entornos de simulación actuales, que dependen de reglas fijas y no capturan la complejidad de las decisiones del mundo real.",
+      "method_es": "Implementación de árbitros basados en LLM que juzgan las decisiones de los agentes basándose en conocimiento experto codificado en prompts.",
+      "takeaway_es": "Mejora la evaluación de agentes de IA en tareas de planificación estratégica y gestión empresarial.",
       "url": "https://arxiv.org/abs/2612.02437v2",
       "pdf_url": "https://arxiv.org/pdf/2612.02437v2.pdf",
       "source": "arXiv",
@@ -993,75 +1042,14 @@
       "categories": [
         "ia"
       ],
-      "primary_category": "emprendimiento",
+      "primary_category": "ia",
       "is_crossover": false,
       "importance": 8,
       "tags": [
-        "Estrategia",
-        "Simulación",
-        "IA"
-      ]
-    },
-    {
-      "id": "paper-fab7506072",
-      "type": "paper",
-      "title_es": "Marketing Habilitado por IA en PYMES y Firmas Emprendedoras: Un Análisis Bibliométrico en la UE",
-      "original_title": "AI-enabled marketing in SMEs and entrepreneurial firms – An EU-based bibliometric analysis",
-      "summary_es": "Examina la evolución y adopción de la inteligencia artificial en los procesos de marketing y modelos de negocio de pequeñas y medianas empresas en la Unión Europea. Identifica clústeres clave centrados en la innovación digital, la estrategia empresarial y el rendimiento corporativo.",
-      "problem_es": "La escasez de estudios empíricos sobre la integración práctica de herramientas de IA en PYMES y ecosistemas de emprendimiento europeos.",
-      "method_es": "Análisis bibliométrico y de co-ocurrencia de palabras clave utilizando bases de datos científicas de la Web of Science.",
-      "takeaway_es": "Ayuda a los emprendedores tecnológicos a identificar tendencias clave para acelerar la transformación digital en sus empresas.",
-      "url": "https://doi.org/10.14267/veztud.2026.12.06",
-      "pdf_url": "https://journals.lib.uni-corvinus.hu/index.php/vezetestudomany/article/download/2357/3490",
-      "source": "Vezetéstudomány / Budapest Management Re",
-      "paper_code": "DOI:10.14267/veztud.2026.12.06",
-      "authors": [
-        "Renáta Németh",
-        "Regina Zsuzsánna Reicher"
-      ],
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "categories": [
-        "ia"
-      ],
-      "primary_category": "emprendimiento",
-      "is_crossover": false,
-      "importance": 7,
-      "tags": [
-        "Emprendimiento",
         "IA",
-        "Innovación"
-      ]
-    },
-    {
-      "id": "paper-a64bf56823",
-      "type": "paper",
-      "title_es": "Conectados pero no Amortiguados: Fundamentos Digitales, Preparación para la IA y Crecimiento de PYMES",
-      "original_title": "Connected but not cushioned: digital foundations, AI preparedness and SME growth under trade frictions and downturns in 181 economies",
-      "summary_es": "Analiza datos globales de más de 181 economías para evaluar cómo la adopción de sitios web y la preparación para la inteligencia artificial afectan la resiliencia y el crecimiento de las PYMES ante crisis económicas.",
-      "problem_es": "La persistente brecha digital entre grandes corporaciones y PYMES frente a fricciones comerciales y recesiones económicas.",
-      "method_es": "Modelos econométricos de efectos fijos utilizando encuestas del Banco Mundial y el Índice de Preparación para la IA del FMI.",
-      "takeaway_es": "Cuantifica el impacto real de la infraestructura digital en la productividad y ventas de las empresas emergentes.",
-      "url": "https://doi.org/10.21203/rs.3.rs-11832291/v1",
-      "pdf_url": "https://www.researchsquare.com/article/rs-11832291/v1.pdf?c=1797343225000",
-      "source": "Research Square",
-      "paper_code": "DOI:10.21203/rs.3.rs-11832291/v1",
-      "authors": [
-        "Odri Prince Agustinus D. Sembiring",
-        "Nadine Griselda",
-        "Audrey Theodora Br Kembaren",
-        "Yokanan Ebenna Ezera Pradana"
-      ],
-      "published_at": "2026-12-15T12:00:00+00:00",
-      "categories": [
-        "ia"
-      ],
-      "primary_category": "emprendimiento",
-      "is_crossover": false,
-      "importance": 7,
-      "tags": [
-        "PYMES",
-        "Transformación Digital",
-        "Economía"
+        "Toma de Decisiones",
+        "LLM",
+        "Simulación"
       ]
     }
   ],
